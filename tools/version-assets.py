@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ["site.css", "site.js", "boot.js", "github-data.js", "icons.svg"]
-PAGES = ["index.html", "404.html", "privacy/index.html", "terms/index.html", "cookies/index.html"]
+PAGES = ["index.html", "404.html", "privacy/index.html", "terms/index.html", "cookies/index.html", "styles/index.html"]
 
 
 def short_hash(name):

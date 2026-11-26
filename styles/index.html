@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06080c">
+<title data-en="Style directions · Seb (DooubleTap)">Pistes de style · Seb (DooubleTap)</title>
+<meta name="description" content="Cinq directions visuelles possibles pour dooubletap.github.io, avec un aperçu de chacune.">
+<link rel="canonical" href="https://dooubletap.github.io/styles/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css?v=a3751aca">
+<link rel="stylesheet" href="styles.css?v=1">
+<script src="../assets/boot.js?v=9285336d"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content">Aller au contenu</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="Seb (DooubleTap), accueil" data-en-label="Seb (DooubleTap), home">
+      <img src="../assets/avatar.webp" alt="" width="36" height="36">
+      <span class="txt">Seb<span class="handle">@DooubleTap</span><span class="cur" aria-hidden="true">_</span></span>
+    </a>
+    <nav class="links" id="navlinks" aria-label="Pages" data-en-label="Pages">
+      <a href="../" data-en="← Home">← Accueil</a>
+      <a href="#s1" data-en="1 Terminal">1 Terminal</a>
+      <a href="#s2" data-en="2 Editorial">2 Éditorial</a>
+      <a href="#s3" data-en="3 Blueprint">3 Plan</a>
+      <a href="#s4" data-en="4 Brutalist">4 Brutaliste</a>
+      <a href="#s5" data-en="5 Control panel">5 Console</a>
+    </nav>
+    <div class="controls">
+      <div class="lang" role="group" aria-label="Langue / Language">
+        <button type="button" data-set-lang="fr" class="on" lang="fr" aria-pressed="true" aria-label="Français">FR</button>
+        <button type="button" data-set-lang="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
+      </div>
+      <button type="button" class="theme-switch" id="theme-switch" role="switch" aria-checked="true" aria-label="Mode sombre" data-en-label="Dark mode">
+        <svg class="i ico sun" aria-hidden="true"><use href="../assets/icons.svg?v=6f0d8c25#i-sun"/></svg>
+        <svg class="i ico moon" aria-hidden="true"><use href="../assets/icons.svg?v=6f0d8c25#i-moon"/></svg>
+        <span class="knob" aria-hidden="true"></span>
+      </button>
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="navlinks" aria-label="Menu">
+        <svg class="i" aria-hidden="true"><use href="../assets/icons.svg?v=6f0d8c25#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1" class="wrap">
+
+  <div class="sx-hero">
+    <p class="kicker" data-en="Style board">Planche de style</p>
+    <h1 data-en="Five ways to make the site look like you, not like a template">Cinq façons de faire ressembler le site à toi, pas à un gabarit</h1>
+    <p class="lede" data-en="Same content in every preview (Seb, jobsite.im, a schedule), five different identities. Each one keeps your rules: dark by default, orange, green and blue with fixed jobs, no third parties, FR/EN."> Même contenu dans chaque aperçu (Seb, jobsite.im, un horaire), cinq identités différentes. Chacune garde tes règles : sombre par défaut, orange, vert et bleu avec des rôles fixes, aucun tiers, FR/EN.</p>
+    <div class="sx-toc">
+      <a href="#s1">01 Terminal</a>
+      <a href="#s2" data-en="02 Editorial">02 Éditorial</a>
+      <a href="#s3" data-en="03 Blueprint">03 Plan technique</a>
+      <a href="#s4" data-en="04 Brutalist">04 Brutaliste</a>
+      <a href="#s5" data-en="05 Control panel">05 Console</a>
+    </div>
+  </div>
+
+  <aside class="sx-why">
+    <h2 data-en="What makes the current page feel templated">Ce qui fait « gabarit » sur la page actuelle</h2>
+    <ul>
+      <li data-en="Soft color blobs and a grid behind the hero: the default look of every generated landing page.">Des taches de couleur floues et une grille derrière le hero : le look par défaut de toute page générée.</li>
+      <li data-en="Icon chips orbiting the avatar: decorative, says nothing about what you build.">Des puces d’icônes qui tournent autour de l’avatar : décoratif, ça ne dit rien de ce que tu bâtis.</li>
+      <li data-en="Every project is the same rounded card with the same pill tags, so nothing is the headline.">Chaque projet est la même carte arrondie avec les mêmes étiquettes, donc rien n’est mis en avant.</li>
+      <li data-en="Monospace headings everywhere, so the type has no hierarchy or voice of its own.">Des titres en monospace partout : la typo n’a ni hiérarchie ni voix propre.</li>
+      <li data-en="The strongest asset (a real product with a live demo) sits in a card among equals, not at the center.">Ton meilleur atout (un vrai produit avec une démo en direct) est une carte parmi les autres, pas le centre de la page.</li>
+    </ul>
+  </aside>
+
+  <!-- ========================= 1 TERMINAL ========================= -->
+  <section class="sx" id="s1" aria-labelledby="h1">
+    <div class="sx-head"><span class="sx-n">01</span><h2 id="h1" data-en="Real terminal">Vrai terminal</h2></div>
+    <p class="sx-tag" data-en="The terminal stops being a decoration and becomes the whole interface: one column, a prompt, commands as navigation. No cards.">Le terminal arrête d’être une décoration et devient toute l’interface : une colonne, un prompt, des commandes comme navigation. Aucune carte.</p>
+    <div class="sx-grid">
+      <div class="mock m1" role="img" aria-label="Aperçu : page en forme de terminal" data-en-label="Preview: terminal-style page">
+        <div class="bar"><b></b><b></b><b></b><span>seb@gatineau: ~</span></div>
+        <div class="in" aria-hidden="true">
+          <div><span class="p">seb@gatineau</span><span class="d">:~$</span> whoami</div>
+          <div class="big">Seb<span class="p">.</span> <span class="d" style="font-size:14px;font-weight:400">@DooubleTap</span></div>
+          <div class="d" data-en="builds software companies pay for. since 2013.">bâtit des logiciels que des entreprises paient. depuis 2013.</div>
+          <div style="margin-top:10px"><span class="p">seb@gatineau</span><span class="d">:~$</span> ls projets/</div>
+          <div><span class="h">jobsite.im/</span>  kron/  3dqueb/  pisg/  lastway/</div>
+          <div style="margin-top:10px"><span class="p">seb@gatineau</span><span class="d">:~$</span> open jobsite.im <span class="cur"></span></div>
+          <div class="d" style="margin-top:10px"># <span data-en="[tab] to complete · [?] for help">[tab] pour compléter · [?] pour l’aide</span></div>
+        </div>
+      </div>
+      <div class="sx-info">
+        <div><h3 data-en="Idea">Idée</h3><p data-en="Each section is a command whose output is the content. Projects are a <code>ls</code>, the stack is a <code>cat stack.txt</code>. Typing is optional: links work normally.">Chaque section est une commande dont la sortie est le contenu. Les projets sont un <code>ls</code>, les outils un <code>cat stack.txt</code>. Taper est optionnel : les liens fonctionnent normalement.</p></div>
+        <div><h3 data-en="Palette and type">Palette et typo</h3>
+          <div class="sw"><span><i style="background:#04070a"></i>#04070a</span><span><i style="background:#3dffa2"></i>#3dffa2</span><span><i style="background:#ff8a3d"></i>#ff8a3d</span><span><i style="background:#43b8ff"></i>#43b8ff</span></div>
+          <p style="margin-top:6px" data-en="One monospace stack, two weights.">Une seule pile monospace, deux graisses.</p></div>
+        <div><h3 data-en="Pros / cons">Pour / contre</h3><ul><li data-en="<strong>Pro:</strong> closest to your current identity, lightest page, zero images."><strong>Pour :</strong> le plus proche de ton identité actuelle, page la plus légère, zéro image.</li><li data-en="<strong>Con:</strong> long text in monospace tires fast; a product pitch needs care."><strong>Contre :</strong> le texte long en monospace fatigue vite; un argumentaire produit demande du soin.</li></ul></div>
+        <div><h3 data-en="Effort">Effort</h3><p data-en="Medium. Rewrite the hero and project sections, keep the rest.">Moyen. Réécrire le hero et les projets, garder le reste.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= 2 EDITORIAL ========================= -->
+  <section class="sx" id="s2" aria-labelledby="h2">
+    <div class="sx-head"><span class="sx-n">02</span><h2 id="h2" data-en="Editorial">Éditorial</h2></div>
+    <p class="sx-tag" data-en="A tech magazine, not an app. A big serif voice, text first, thin rules, numbered entries. The opposite of a dashboard.">Un magazine techno, pas une appli. Une grande voix en serif, le texte d’abord, des filets fins, des entrées numérotées. Le contraire d’un tableau de bord.</p>
+    <div class="sx-grid">
+      <div class="mock m2" role="img" aria-label="Aperçu : page style magazine" data-en-label="Preview: magazine-style page">
+        <div class="bar"><b></b><b></b><b></b><span>dooubletap.github.io</span></div>
+        <div class="in" aria-hidden="true">
+          <div>
+            <div class="kick" data-en="Gatineau · since 2013">Gatineau · depuis 2013</div>
+            <h4>Seb<em>.</em></h4>
+            <p data-en="I build software companies actually pay for. First, jobsite.im: the team schedule that replaces the shared spreadsheet.">Je bâtis des logiciels que les entreprises paient vraiment. D’abord jobsite.im : l’horaire d’équipe qui remplace le chiffrier partagé.</p>
+          </div>
+          <div class="col">
+            <div><span class="no">N° 01</span><strong>jobsite.im</strong><small data-en="SaaS · schedules · Node, SQLite">SaaS · horaires · Node, SQLite</small></div>
+            <div><span class="no">N° 02</span><strong>Kron</strong><small data-en="Discord bot · web panel">Bot Discord · panel web</small></div>
+            <div><span class="no">N° 03</span><strong>3DQueb</strong><small data-en="B2B portal · Law 25">Portail B2B · Loi 25</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="sx-info">
+        <div><h3 data-en="Idea">Idée</h3><p data-en="Big italic serif headlines, one orange accent used sparingly (links, numbers), generous white space. Projects read like articles, not tiles.">De grands titres serif en italique, un seul accent orange utilisé avec parcimonie (liens, numéros), beaucoup d’air. Les projets se lisent comme des articles, pas des tuiles.</p></div>
+        <div><h3 data-en="Palette and type">Palette et typo</h3>
+          <div class="sw"><span><i style="background:#0d0b08"></i>#0d0b08</span><span><i style="background:#efe7d8"></i>#efe7d8</span><span><i style="background:#ff8a3d"></i>#ff8a3d</span></div>
+          <p style="margin-top:6px" data-en="Georgia / system serif for headings, system sans for body, mono only for labels. Green and blue appear only on status and links.">Georgia / serif système pour les titres, sans système pour le texte, mono seulement pour les étiquettes. Vert et bleu seulement sur les statuts et liens.</p></div>
+        <div><h3 data-en="Pros / cons">Pour / contre</h3><ul><li data-en="<strong>Pro:</strong> instantly different from every dev portfolio, great for a product pitch."><strong>Pour :</strong> tout de suite différent de tous les portfolios de dev, excellent pour un argumentaire produit.</li><li data-en="<strong>Con:</strong> loses the neon/terminal flavor you like; the 3 colors carry less weight."><strong>Contre :</strong> perd la saveur néon/terminal que tu aimes; les 3 couleurs pèsent moins.</li></ul></div>
+        <div><h3 data-en="Effort">Effort</h3><p data-en="Medium to high. New type scale and layout, same content.">Moyen à élevé. Nouvelle échelle typo et mise en page, même contenu.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= 3 BLUEPRINT ========================= -->
+  <section class="sx" id="s3" aria-labelledby="h3">
+    <div class="sx-head"><span class="sx-n">03</span><h2 id="h3" data-en="Technical blueprint">Plan technique</h2></div>
+    <p class="sx-tag" data-en="Engineering drawing: blue-print grid, labeled boxes, dimension lines. Fits an architect-minded developer who talks about clean architecture.">Dessin d’ingénieur : grille de plan, boîtes étiquetées, lignes de cote. Colle à un développeur qui parle d’architecture propre.</p>
+    <div class="sx-grid">
+      <div class="mock m3" role="img" aria-label="Aperçu : page style plan technique" data-en-label="Preview: blueprint-style page">
+        <div class="bar"><b></b><b></b><b></b><span>DWG-2026-SEB · REV A</span></div>
+        <div class="in" aria-hidden="true">
+          <div class="box a" data-ref="REF A · AUTEUR">
+            <h4>Seb<span style="color:#ffb27a">.</span></h4>
+            <p data-en="Software for real businesses. Clean architecture, readable a year later.">Logiciels pour de vraies entreprises. Architecture propre, lisible un an plus tard.</p>
+          </div>
+          <div class="dim"><span>1140 px</span></div>
+          <div class="box b" data-ref="REF B · jobsite.im">
+            <div class="row"><span>Truck 1</span><b>✓ 7:00</b></div>
+            <div class="row"><span>Truck 2</span><b>✓ 12:00</b></div>
+            <div class="row"><span>Van 1</span><b>· 16:00</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="sx-info">
+        <div><h3 data-en="Idea">Idée</h3><p data-en="Sections are numbered sheets (A, B, C). The stack becomes a block diagram, projects are labeled parts. Thin 1.5px lines instead of shadows and glow.">Les sections sont des feuilles numérotées (A, B, C). Les outils deviennent un schéma en blocs, les projets des pièces étiquetées. Des traits fins de 1,5 px à la place des ombres et des lueurs.</p></div>
+        <div><h3 data-en="Palette and type">Palette et typo</h3>
+          <div class="sw"><span><i style="background:#08213d"></i>#08213d</span><span><i style="background:#43b8ff"></i>#43b8ff</span><span><i style="background:#ffb27a"></i>#ffb27a</span><span><i style="background:#3dffa2"></i>#3dffa2</span></div>
+          <p style="margin-top:6px" data-en="Mono for labels and body, a bold sans for the big names. Blue leads; orange only for annotations; green only for “ok / confirmed”.">Mono pour les étiquettes et le texte, un sans gras pour les gros noms. Le bleu domine; l’orange seulement pour les annotations; le vert seulement pour « ok / confirmé ».</p></div>
+        <div><h3 data-en="Pros / cons">Pour / contre</h3><ul><li data-en="<strong>Pro:</strong> a real concept tied to your work; very memorable; all CSS, no images."><strong>Pour :</strong> un vrai concept lié à ton travail; très mémorable; tout en CSS, aucune image.</li><li data-en="<strong>Con:</strong> the blue grid must stay quiet behind long text or it hurts reading."><strong>Contre :</strong> la grille bleue doit rester discrète derrière le texte long sinon elle nuit à la lecture.</li></ul></div>
+        <div><h3 data-en="Effort">Effort</h3><p data-en="Medium. Mostly CSS (grid background, outlined boxes).">Moyen. Surtout du CSS (fond quadrillé, boîtes à contour).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= 4 BRUTALIST ========================= -->
+  <section class="sx" id="s4" aria-labelledby="h4">
+    <div class="sx-head"><span class="sx-n">04</span><h2 id="h4" data-en="Neo-brutalist">Néo-brutaliste</h2></div>
+    <p class="sx-tag" data-en="Flat colors, thick black borders, hard offset shadows, huge type. No gradients, no glow, no blur. Loud on purpose. Offered here with a light page; a dark version is possible.">Couleurs franches, bordures noires épaisses, ombres dures décalées, énorme typo. Aucun dégradé, aucune lueur, aucun flou. Bruyant exprès. Montré ici avec une page claire; une version sombre est possible.</p>
+    <div class="sx-grid">
+      <div class="mock m4" role="img" aria-label="Aperçu : page néo-brutaliste" data-en-label="Preview: neo-brutalist page">
+        <div class="bar"><b></b><b></b><b></b><span>DOOUBLETAP.GITHUB.IO</span></div>
+        <div class="in" aria-hidden="true">
+          <h4>Seb<mark>.im</mark><br><span data-en="builds it.">bâtit ça.</span></h4>
+          <p data-en="Team schedules, Discord bots and bilingual web apps. No account, no app, one link.">Horaires d’équipe, bots Discord et applis web bilingues. Pas de compte, pas d’appli, un lien.</p>
+          <div class="rowb"><span class="blk o">jobsite.im →</span><span class="blk g">Kron</span><span class="blk b">3DQueb</span><span class="blk">pisg</span></div>
+        </div>
+      </div>
+      <div class="sx-info">
+        <div><h3 data-en="Idea">Idée</h3><p data-en="Each project is a solid color block with a hard shadow that shifts on hover. Orange, green and blue become flat fills, one per category, which is the clearest use of your 3-color rule.">Chaque projet est un bloc de couleur pleine avec une ombre dure qui bouge au survol. L’orange, le vert et le bleu deviennent des aplats, un par catégorie : l’usage le plus clair de ta règle des 3 couleurs.</p></div>
+        <div><h3 data-en="Palette and type">Palette et typo</h3>
+          <div class="sw"><span><i style="background:#f2efe6"></i>#f2efe6</span><span><i style="background:#0b0b0b"></i>#0b0b0b</span><span><i style="background:#ff8a3d"></i>#ff8a3d</span><span><i style="background:#3dffa2"></i>#3dffa2</span><span><i style="background:#43b8ff"></i>#43b8ff</span></div>
+          <p style="margin-top:6px" data-en="A heavy system sans (Arial Black / Impact fallback) for display, plain sans for body.">Un sans système très gras (Arial Black / Impact en repli) pour les titres, sans simple pour le texte.</p></div>
+        <div><h3 data-en="Pros / cons">Pour / contre</h3><ul><li data-en="<strong>Pro:</strong> impossible to confuse with a template; very readable; light on CPU."><strong>Pour :</strong> impossible à confondre avec un gabarit; très lisible; léger pour le processeur.</li><li data-en="<strong>Con:</strong> far from your neon-dark identity; may feel too playful for a business product."><strong>Contre :</strong> loin de ton identité néon sombre; peut sembler trop ludique pour un produit d’affaires.</li></ul></div>
+        <div><h3 data-en="Effort">Effort</h3><p data-en="High. New components, new dark-mode rules.">Élevé. Nouveaux composants, nouvelles règles de mode sombre.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= 5 CONTROL PANEL ========================= -->
+  <section class="sx" id="s5" aria-labelledby="h5">
+    <div class="sx-head"><span class="sx-n">05</span><h2 id="h5" data-en="Control panel">Console de contrôle</h2></div>
+    <p class="sx-tag" data-en="Lead with the product: the first screen shows jobsite.im at work (the schedule, confirmations) instead of a portrait. Dense panels, small status LEDs, big numbers.">Le produit en premier : le premier écran montre jobsite.im au travail (l’horaire, les confirmations) au lieu d’un portrait. Panneaux denses, petites DEL d’état, gros chiffres.</p>
+    <div class="sx-grid">
+      <div class="mock m5" role="img" aria-label="Aperçu : page en forme de console de contrôle" data-en-label="Preview: control-panel page">
+        <div class="bar"><b></b><b></b><b></b><span>console · seb</span></div>
+        <div class="in" aria-hidden="true">
+          <div class="pn">
+            <div class="lb"><i class="led"></i><span data-en="Operator">Opérateur</span></div>
+            <div class="name">Seb<em>.</em></div>
+            <div style="font-size:12.5px;color:#a9b8c9" data-en="Gatineau · SaaS · available for serious projects">Gatineau · SaaS · disponible pour projets sérieux</div>
+            <div class="bars"><i style="height:30%"></i><i style="height:45%"></i><i style="height:40%"></i><i style="height:62%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:100%"></i></div>
+          </div>
+          <div class="pn">
+            <div class="lb"><i class="led"></i>jobsite.im · <span data-en="Tuesday">Mardi</span></div>
+            <div class="num">5<small>/6 <span data-en="confirmed">confirmées</span></small></div>
+            <table>
+              <tr><td>Truck 1</td><td class="ok">✓ 7:00</td></tr>
+              <tr><td>Truck 4</td><td class="wt">· 8:00</td></tr>
+              <tr><td>Van 2</td><td class="ok">✓ 6:30</td></tr>
+              <tr><td>Truck 5</td><td class="ok">✓ 7:00</td></tr>
+              <tr><td>Van 1</td><td class="ok">✓ 16:00</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="sx-info">
+        <div><h3 data-en="Idea">Idée</h3><p data-en="The hero is a live-looking panel of the real product, in CSS only (no screenshots, no requests). The portfolio sections become modules of the same console.">Le hero est un panneau d’allure vivante du vrai produit, en CSS seulement (pas de captures, pas de requêtes). Les sections du portfolio deviennent des modules de la même console.</p></div>
+        <div><h3 data-en="Palette and type">Palette et typo</h3>
+          <div class="sw"><span><i style="background:#05080c"></i>#05080c</span><span><i style="background:#0b1118"></i>#0b1118</span><span><i style="background:#3dffa2"></i>#3dffa2</span><span><i style="background:#43b8ff"></i>#43b8ff</span><span><i style="background:#ff8a3d"></i>#ff8a3d</span></div>
+          <p style="margin-top:6px" data-en="Mono for numbers, sans for sentences. Green = status, blue = data, orange = actions.">Mono pour les chiffres, sans pour les phrases. Vert = statut, bleu = données, orange = actions.</p></div>
+        <div><h3 data-en="Pros / cons">Pour / contre</h3><ul><li data-en="<strong>Pro:</strong> sells jobsite.im within three seconds; keeps your neon dark look, but with a reason for every glow."><strong>Pour :</strong> vend jobsite.im en trois secondes; garde ton look néon sombre, avec une raison pour chaque lueur.</li><li data-en="<strong>Con:</strong> easy to overdo into a generic “dashboard” look; panels need real data to feel true."><strong>Contre :</strong> facile de tomber dans le look « dashboard » générique; les panneaux doivent contenir de vraies données pour sonner vrai.</li></ul></div>
+        <div><h3 data-en="Effort">Effort</h3><p data-en="Medium. Rebuild the hero and the jobsite.im card; reuse the rest.">Moyen. Refaire le hero et la carte jobsite.im; réutiliser le reste.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= COMPARISON ========================= -->
+  <section class="sx-cmp" aria-labelledby="hc">
+    <h2 id="hc" style="margin-bottom:18px" data-en="Side by side">Côte à côte</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Comparaison" data-en-label="Comparison">
+      <table>
+        <thead><tr><th data-en="Direction">Direction</th><th data-en="Mood">Ambiance</th><th data-en="Distance from today">Distance d’aujourd’hui</th><th data-en="Best at">Meilleur pour</th><th data-en="Effort">Effort</th></tr></thead>
+        <tbody>
+          <tr><td>01 Terminal</td><td data-en="Hacker, sober">Hacker, sobre</td><td data-en="Small">Petite</td><td data-en="Personality">Personnalité</td><td data-en="Medium">Moyen</td></tr>
+          <tr><td data-en="02 Editorial">02 Éditorial</td><td data-en="Calm, premium">Calme, haut de gamme</td><td data-en="Large">Grande</td><td data-en="Selling a product">Vendre un produit</td><td data-en="Medium–high">Moyen–élevé</td></tr>
+          <tr><td data-en="03 Blueprint">03 Plan technique</td><td data-en="Precise, engineered">Précis, ingénierie</td><td data-en="Medium">Moyenne</td><td data-en="Memorability">Mémorabilité</td><td data-en="Medium">Moyen</td></tr>
+          <tr><td data-en="04 Brutalist">04 Brutaliste</td><td data-en="Loud, playful">Bruyant, ludique</td><td data-en="Very large">Très grande</td><td data-en="Standing out">Se démarquer</td><td data-en="High">Élevé</td></tr>
+          <tr><td data-en="05 Control panel">05 Console</td><td data-en="Product-first">Produit d’abord</td><td data-en="Small–medium">Petite–moyenne</td><td data-en="Converting to jobsite.im">Convertir vers jobsite.im</td><td data-en="Medium">Moyen</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sx-pick" data-en="<strong>My pick:</strong> 05 for the front page (the product is your best argument) with the 03 blueprint look for the section headings. They share the blue/green/orange roles, so they combine without a clash.">
+      <strong>Mon choix :</strong> 05 pour la page d’accueil (le produit est ton meilleur argument) avec le look 03 pour les titres de section. Ils partagent les rôles bleu/vert/orange, donc ils se marient sans heurt.</p>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <p class="sig"><span class="o">Doouble</span><span class="g">Tap</span><span class="b">.</span> © 2013–<span data-year>2026</span></p>
+      <nav aria-label="Pages légales" data-en-label="Legal pages">
+        <a href="../" data-en="Home">Accueil</a>
+        <a href="../privacy/" data-en="Privacy policy">Politique de confidentialité</a>
+        <a href="../terms/" data-en="Terms of use">Conditions d’utilisation</a>
+        <a href="../cookies/" data-en="Cookie policy">Politique relative aux témoins</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="../assets/site.js?v=ce6b3fbd"></script>
+</body>
+</html>
