@@ -6,210 +6,178 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#ebe5d6">
+<meta name="theme-color" content="#f6f7fb">
 <title data-en="Seb (DooubleTap) · maker of jobsite.im, web software &amp; Discord bots">Seb (DooubleTap) · créateur de jobsite.im, logiciels web &amp; bots Discord</title>
-<meta name="description" content="Portfolio de Seb (DooubleTap), développeur canadien-français à Gatineau : jobsite.im, l’horaire d’équipe partagé par un seul lien, Kron, un bot Discord modulaire avec panel web, et des applis web bilingues. Avec Claude Code.">
+<meta name="description" content="Seb (DooubleTap), développeur canadien-français à Gatineau : jobsite.im, Kron, des applis web bilingues et des bots Discord. Logiciels que les entreprises paient pour utiliser.">
 <link rel="canonical" href="https://dooubletap.github.io/newindex/">
-<link rel="alternate" hreflang="fr-CA" href="https://dooubletap.github.io/">
-<link rel="alternate" hreflang="en-CA" href="https://dooubletap.github.io/">
-<meta property="og:title" content="Seb · DooubleTap">
-<meta property="og:description" content="jobsite.im, Kron et des applis web bilingues. Développeur depuis 2013.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://dooubletap.github.io/">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="preload" href="../assets/fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
-<script src="../assets/home-boot.js?v=t2"></script>
-<link rel="stylesheet" href="../assets/home.css?v=t2">
+<link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<script src="../assets/home-boot.js?v=t4"></script>
+<link rel="stylesheet" href="../assets/home.css?v=t4">
 </head>
 <body>
 <a class="skip" href="#main" data-en="Skip to content">Aller au contenu</a>
 
-<header class="top">
-  <div class="wrap">
-    <b>DOOUBLETAP</b>
-    <span class="clock" id="clock" aria-hidden="true">Gatineau, QC</span>
-    <nav aria-label="Navigation" data-en-label="Navigation">
-      <a href="#sites" data-en="Live sites">En ligne</a>
-      <a href="#archives" data-en="Archive">Archives</a>
-      <a href="#stack">Stack</a>
-      <a href="#github">GitHub</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="ctl">
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top"><b>DT</b>DooubleTap</a>
+    <a class="l" href="#produits" data-en="Work">Réalisations</a>
+    <a class="l" href="#services">Services</a>
+    <a class="l" href="#github">GitHub</a>
+    <a class="l" href="#contact">Contact</a>
+    <div class="seg" role="group" aria-label="Langue" data-en-label="Language">
       <button type="button" data-set-lang="fr" aria-pressed="true">FR</button>
       <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-      <button type="button" id="theme-btn" aria-label="Changer de thème" data-en-label="Switch theme">◐</button>
     </div>
+    <button type="button" class="th" id="theme-btn" aria-label="Changer de thème" data-en-label="Switch theme">◐</button>
   </div>
 </header>
 
 <main id="main">
-<div class="hero wrap">
-  <p class="lab"><span data-en="Portfolio · edition 2026">Portfolio · édition 2026</span><span>45.42°N 75.70°O</span></p>
-  <h1 class="mark" id="mark" title="Double-tap" aria-label="DooubleTap">D<i>oo</i>uble<i>T</i>ap</h1>
-  <div class="hero-grid">
-    <div class="hero-txt">
-      <div class="stamp" aria-hidden="true">
-        <svg viewBox="0 0 100 100"><defs><path id="c" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text><textPath href="#c">disponible · available · disponible · available ·</textPath></text></svg>
-      </div>
-      <p class="big" data-en="I build software businesses pay for. <em>Not</em> templates.">Je bâtis des logiciels que les entreprises paient pour utiliser. <em>Pas</em> des gabarits.</p>
-      <p class="small" data-en="Seb, French-Canadian developer born in 1984, on GitHub since 2013. My main project is jobsite.im, the crew schedule that replaces the shared spreadsheet, plus Kron, a modular Discord bot with its own web panel. Clean architecture, speed, and code still readable a year later.">Seb, développeur canadien-français né en 1984, sur GitHub depuis 2013. Mon projet principal : jobsite.im, l’horaire d’équipe qui remplace le chiffrier partagé, et Kron, un bot Discord modulaire avec son propre panel web. Architecture propre, performance et du code encore lisible un an plus tard.</p>
+<div class="hero wrap" id="top">
+  <div class="hero-g">
+    <div>
+      <span class="eyebrow"><i></i><span data-en="Available · Gatineau, QC">Disponible · Gatineau, QC</span></span>
+      <h1 data-en="Web software that <span class='ser'>actually works</span> for your business.">Des logiciels web qui <span class="ser">travaillent vraiment</span> pour votre entreprise.</h1>
+      <p class="sub" data-en="I design and build products end to end, from the database to the billing: jobsite.im, Kron, bilingual web apps and Discord bots. Real users, real subscriptions.">Je conçois et bâtis des produits de bout en bout, de la base de données à la facturation : jobsite.im, Kron, des applis web bilingues et des bots Discord. De vrais utilisateurs, de vrais abonnements.</p>
       <div class="cta">
-        <a class="btn p" href="#sites" data-en="See what’s live ↓">Voir ce qui est en ligne ↓</a>
-        <a class="btn" href="#contact" data-en="Write to me">M’écrire</a>
+        <a class="btn p" href="#produits" data-en="See my work">Voir mes réalisations</a>
+        <a class="btn" href="#contact" data-en="Start a project">Lancer un projet</a>
+      </div>
+      <div class="proof">
+        <div><b data-gh="since">2013</b><span data-en="on GitHub since">sur GitHub depuis</span></div>
+        <div><b data-gh="public_repos">134</b><span data-en="public repos">dépôts publics</span></div>
+        <div><b>40+</b><span data-en="Kron modules">modules dans Kron</span></div>
+        <div><b>FR · EN</b><span data-en="bilingual by default">bilingue d’office</span></div>
       </div>
     </div>
-    <dl class="fiche">
-      <div><dt data-en="Based in">Basé à</dt><dd>Gatineau, QC</dd></div>
-      <div><dt data-en="On GitHub since">Sur GitHub depuis</dt><dd data-gh="since">2013</dd></div>
-      <div><dt data-en="Public repos">Dépôts publics</dt><dd data-gh="public_repos">134</dd></div>
-      <div><dt data-en="Own projects">Projets perso</dt><dd data-gh="own">36</dd></div>
-      <div><dt data-en="Flagship">Produit phare</dt><dd>jobsite.im</dd></div>
-      <div><dt data-en="Languages">Langues</dt><dd>FR · EN</dd></div>
-      <div><dt data-en="Built with">Bâti avec</dt><dd>Claude Code</dd></div>
-    </dl>
+
+    <div class="dev" aria-label="Démo interactive de jobsite.im" data-en-label="Interactive jobsite.im demo">
+      <div class="board">
+        <div class="b-bar"><i></i><i></i><i></i><span>jobsite.im/app</span><em id="b-day">Mardi</em></div>
+        <div class="b-prog"><span id="b-prog"></span></div>
+        <ul class="b-rows" id="b-rows"></ul>
+        <div class="b-foot"><span id="b-count"></span><span data-en="Tap a status or a check ↑">Touchez un statut ou un crochet ↑</span></div>
+      </div>
+      <div class="fl a"><small data-en="Employees">Employés</small><b data-en="0 apps to install">0 appli à installer</b></div>
+      <div class="fl b"><small data-en="Share">Partage</small><b data-en="1 link, whole crew">1 lien, toute l’équipe</b></div>
+    </div>
   </div>
 </div>
 
-<!-- ============ LIVE SITES ============ -->
-<section id="sites">
+<div class="mq" aria-hidden="true"><div>
+  <span>Node.js 22</span><span>SQLite</span><span>Stripe</span><span>discord.js</span><span>React</span><span>Fastify</span><span>MariaDB</span><span>Cloudflare</span><span>Lua</span><span>Tcl</span><span>Docusaurus</span><span>Claude Code</span>
+  <span>Node.js 22</span><span>SQLite</span><span>Stripe</span><span>discord.js</span><span>React</span><span>Fastify</span><span>MariaDB</span><span>Cloudflare</span><span>Lua</span><span>Tcl</span><span>Docusaurus</span><span>Claude Code</span>
+</div></div>
+
+<!-- ============ WORK ============ -->
+<section id="produits">
   <div class="wrap">
     <div class="sh rv">
-      <p class="lab" data-en="01 · Live">01 · En ligne</p>
-      <h2 data-en="Things you can open right now">Des choses que vous pouvez ouvrir tout de suite</h2>
-      <p data-en="Real sites, real users. Hover a name (or tap on mobile) and the screenshot follows. Screenshots are saved copies, so this page never calls those sites.">De vrais sites, de vrais utilisateurs. Survolez un nom (ou touchez sur mobile) et la capture suit. Ce sont des copies enregistrées : cette page n’appelle jamais ces sites.</p>
+      <p class="k" data-en="Selected work">Réalisations</p>
+      <h2 data-en="Products with <span class='ser'>real users</span>">Des produits avec de <span class="ser">vrais utilisateurs</span></h2>
+      <p data-en="Live sites you can open right now. Screenshots are saved copies, so this page never calls them.">Des sites en ligne que vous pouvez ouvrir tout de suite. Les captures sont des copies enregistrées : cette page ne les appelle jamais.</p>
     </div>
-    <div class="index">
-      <ol class="rows" id="rows">
-        <li class="row on" data-shot="jobsite">
-          <a class="hd" href="https://jobsite.im" target="_blank" rel="noopener noreferrer"><span class="no">01</span><h3>jobsite.im</h3><span class="st" data-en="Flagship">Produit phare</span></a>
-          <div class="more"><div>
-            <img class="mshot" src="../assets/shots/jobsite.png" alt="Capture de jobsite.im" data-en-alt="Screenshot of jobsite.im" width="960" height="600" loading="lazy">
-            <p data-en="The crew schedule for any trade or shift work. The office fills one board and shares one single link. Employees open it on their phone, tap their name once, see their jobs and confirm: a green check shows up on the board. No app, no account, no password for employees. Stripe plans, CSV exports for Excel and QuickBooks, staff console with audit log, a live demo that resets every hour.">L’horaire d’équipe pour tous les métiers et le travail par quarts. Le bureau remplit un seul tableau et partage un seul lien. Les employés l’ouvrent sur leur téléphone, touchent leur nom une fois, voient leurs jobs et confirment : un crochet vert apparaît sur le tableau. Pas d’appli, pas de compte, pas de mot de passe pour les employés. Forfaits Stripe, exports CSV pour Excel et QuickBooks, console du personnel avec journal d’audit, démo en direct remise à zéro chaque heure.</p>
-            <ul class="tags"><li>Node 22</li><li>SQLite</li><li>Stripe</li><li>FR · EN</li><li data-en="0 dependencies">0 dépendance</li></ul>
-          </div></div>
-        </li>
-        <li class="row" data-shot="kron">
-          <a class="hd" href="https://kronbot.xyz" target="_blank" rel="noopener noreferrer"><span class="no">02</span><h3>Kron</h3><span class="st">Discord</span></a>
-          <div class="more"><div>
-            <img class="mshot" src="../assets/shots/kron.png" alt="Capture de kronbot.xyz" data-en-alt="Screenshot of kronbot.xyz" width="960" height="600" loading="lazy">
-            <p data-en="A modular Discord bot with its own web panel: about forty modules each server turns on and sets up from the browser, Discord OAuth2 login, everything in French and English. Pro licences through Stripe, Whitelabel option, anti-nuke with quarantine, full server backups, and an AI assistant on the support server.">Un bot Discord modulaire avec son propre panel web : une quarantaine de modules que chaque serveur active et configure depuis le navigateur, connexion Discord OAuth2, tout en français et en anglais. Licences Pro via Stripe, option Whitelabel, anti-nuke avec quarantaine, sauvegardes complètes du serveur et une IA sur le serveur de soutien.</p>
-            <ul class="tags"><li>discord.js v14</li><li>Fastify</li><li>React</li><li>MariaDB</li><li>Cloudflare</li></ul>
-          </div></div>
-        </li>
-        <li class="row" data-shot="lastway">
-          <a class="hd" href="https://lastway.ca" target="_blank" rel="noopener noreferrer"><span class="no">03</span><h3>LastWay RP</h3><span class="st">FiveM</span></a>
-          <div class="more"><div>
-            <img class="mshot" src="../assets/shots/lastway.png" alt="Capture de lastway.ca" data-en-alt="Screenshot of lastway.ca" width="960" height="600" loading="lazy">
-            <p data-en="A Quebec roleplay community from top to bottom: the FiveM server and its Lua scripts, the site with Discord OAuth2 login, and the Docusaurus docs. Before that, QBCore and ESX scripts for RPQC and SecretLife.">Une communauté roleplay québécoise de A à Z : le serveur FiveM et ses scripts Lua, le site avec connexion Discord OAuth2 et la documentation Docusaurus. Avant ça, des scripts QBCore et ESX pour RPQC et SecretLife.</p>
-            <ul class="tags"><li>Lua</li><li>MySQL</li><li>OAuth2</li><li>Docusaurus</li></ul>
-          </div></div>
-        </li>
-        <li class="row" data-shot="pisg">
-          <a class="hd" href="https://pisg.github.io/" target="_blank" rel="noopener noreferrer"><span class="no">04</span><h3>pisg</h3><span class="st">IRC</span></a>
-          <div class="more"><div>
-            <img class="mshot" src="../assets/shots/pisg.png" alt="Capture de pisg.github.io" data-en-alt="Screenshot of pisg.github.io" width="960" height="600" loading="lazy">
-            <p data-en="The new site for pisg 1.0a, the IRC statistics generator: the full manual with all 108 options, twelve themes, a live theme creator and real example pages. Zero external requests.">Le nouveau site de pisg 1.0a, le générateur de statistiques IRC : le manuel complet et ses 108 options, douze thèmes, un créateur de thèmes en direct et de vraies pages d’exemple. Aucune requête externe.</p>
-            <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li><li>Claude Code</li></ul>
-          </div></div>
-        </li>
-        <li class="row" data-shot="duckhunt">
-          <a class="hd" href="https://duckhunt-steel.vercel.app" target="_blank" rel="noopener noreferrer"><span class="no">05</span><h3>duckhunt</h3><span class="st">IRC</span></a>
-          <div class="more"><div>
-            <img class="mshot" src="../assets/shots/duckhunt.png" alt="Capture de la boutique duckhunt" data-en-alt="Screenshot of the duckhunt shop" width="960" height="600" loading="lazy">
-            <p data-en="The web shop for the duckhunt game on IRC Undernet #Canada: players spend what they hunted. Paired with duckhunt.mrc, the mIRC side of the game.">La boutique web du jeu duckhunt sur IRC Undernet #Canada : les joueurs dépensent ce qu’ils ont chassé. Va avec duckhunt.mrc, le côté mIRC du jeu.</p>
-            <ul class="tags"><li>HTML</li><li>Vercel</li><li>mIRC</li></ul>
-          </div></div>
-        </li>
-        <li class="row" data-shot="3dqueb">
-          <div class="hd" style="display:grid;grid-template-columns:3.2ch 1fr auto;gap:14px;align-items:baseline;padding:14px 10px 14px 0"><span class="no">06</span><h3>3DQueb</h3><span class="st off" data-en="Private">Privé</span></div>
-          <div class="more"><div>
-            <p data-en="A wholesale ordering portal for Quebec convenience stores, built for a client. The store enters its access code, sees stock and wholesale prices, and the order reaches the supplier as a clean receipt. Law 25 compliant, invisible Turnstile, no tracking. No public link: that’s the client’s.">Un portail de commandes en gros pour les dépanneurs du Québec, bâti pour un client. Le commerçant entre son code d’accès, voit l’inventaire et les prix de gros, et sa commande arrive au fournisseur sous forme de reçu soigné. Conforme à la Loi 25, Turnstile invisible, aucun traçage. Pas de lien public : il appartient au client.</p>
-            <ul class="tags"><li>Node.js</li><li>Turnstile</li><li data-en="Law 25">Loi 25</li></ul>
-          </div></div>
-        </li>
-      </ol>
-      <aside class="stage" aria-hidden="true">
-        <div class="frame">
-          <div class="bar"><i></i><i></i><i></i><span id="url">jobsite.im</span></div>
-          <div class="shots" id="shots">
-            <img data-k="jobsite" class="on" src="../assets/shots/jobsite.png" alt="" width="960" height="600">
-            <img data-k="kron" src="../assets/shots/kron.png" alt="" width="960" height="600" loading="lazy">
-            <img data-k="lastway" src="../assets/shots/lastway.png" alt="" width="960" height="600" loading="lazy">
-            <img data-k="pisg" src="../assets/shots/pisg.png" alt="" width="960" height="600" loading="lazy">
-            <img data-k="duckhunt" src="../assets/shots/duckhunt.png" alt="" width="960" height="600" loading="lazy">
-            <div data-k="3dqueb" class="ph"><b>3DQueb</b><span data-en="Client portal. Nothing public to show, by design.">Portail client. Rien de public à montrer, c’est voulu.</span></div>
-          </div>
-        </div>
-        <p class="cap" data-en="Captures taken December 2026. Sites change; the links are live.">Captures prises en décembre 2026. Les sites changent ; les liens, eux, sont vivants.</p>
-      </aside>
+
+    <article class="case rv">
+      <div class="cs-t">
+        <p class="no"><i></i><span data-en="Flagship · SaaS">Produit phare · SaaS</span></p>
+        <h3>jobsite.im</h3>
+        <p class="role" data-en="Product, engineering, billing">Produit, ingénierie, facturation</p>
+        <p data-en="The crew schedule for any trade or shift work. The office fills one board and shares one link; employees tap their name, see their jobs and confirm, and a green check appears on the board. No app, no account, no password for employees.">L’horaire d’équipe pour tous les métiers et le travail par quarts. Le bureau remplit un tableau et partage un lien ; les employés touchent leur nom, voient leurs jobs et confirment, et un crochet vert apparaît sur le tableau. Pas d’appli, pas de compte, pas de mot de passe pour les employés.</p>
+        <div class="mets"><span>Stripe</span><span data-en="CSV · Excel · QuickBooks">CSV · Excel · QuickBooks</span><span data-en="Staff console + audit log">Console + journal d’audit</span><span data-en="0 dependencies">0 dépendance</span></div>
+        <div class="cs-links"><a class="btn p sm" href="https://jobsite.im" target="_blank" rel="noopener noreferrer" data-en="Open jobsite.im ↗">Ouvrir jobsite.im ↗</a><a class="btn sm" href="https://jobsite.im/crew/demo" target="_blank" rel="noopener noreferrer" data-en="Live demo">Démo en direct</a></div>
+      </div>
+      <div class="shot"><div class="shot-in"><div class="bar"><i></i><i></i><i></i><span>jobsite.im</span></div><img src="../assets/shots/jobsite.png" alt="Capture de jobsite.im" data-en-alt="Screenshot of jobsite.im" width="960" height="600" loading="lazy"></div></div>
+    </article>
+
+    <article class="case rev rv">
+      <div class="cs-t">
+        <p class="no"><i></i><span data-en="Discord bot · web panel">Bot Discord · panel web</span></p>
+        <h3>Kron</h3>
+        <p class="role" data-en="Bot, API, panel, licences">Bot, API, panel, licences</p>
+        <p data-en="A modular Discord bot with its own web panel: about forty modules each server turns on and sets up from the browser, Discord OAuth2 login, everything in French and English. Pro licences through Stripe, a Whitelabel option, anti-nuke with quarantine, full server backups and an AI assistant.">Un bot Discord modulaire avec son propre panel web : une quarantaine de modules que chaque serveur active et configure depuis le navigateur, connexion Discord OAuth2, tout en français et en anglais. Licences Pro via Stripe, option Whitelabel, anti-nuke avec quarantaine, sauvegardes complètes et assistant IA.</p>
+        <div class="mets"><span>discord.js v14</span><span>Fastify</span><span>React</span><span>MariaDB</span><span>Cloudflare</span></div>
+        <div class="cs-links"><a class="btn p sm" href="https://kronbot.xyz" target="_blank" rel="noopener noreferrer" data-en="Open kronbot.xyz ↗">Ouvrir kronbot.xyz ↗</a></div>
+      </div>
+      <div class="shot"><div class="shot-in"><div class="bar"><i></i><i></i><i></i><span>kronbot.xyz</span></div><img src="../assets/shots/kron.png" alt="Capture de kronbot.xyz" data-en-alt="Screenshot of kronbot.xyz" width="960" height="600" loading="lazy"></div></div>
+    </article>
+
+    <article class="case rv">
+      <div class="cs-t">
+        <p class="no"><i></i><span data-en="Community · FiveM">Communauté · FiveM</span></p>
+        <h3>LastWay RP</h3>
+        <p class="role" data-en="Server, scripts, website, docs">Serveur, scripts, site, docs</p>
+        <p data-en="A Quebec roleplay community from top to bottom: the FiveM server and its Lua scripts, the site with Discord OAuth2 login and the Docusaurus docs. Before that, QBCore and ESX scripts for RPQC and SecretLife.">Une communauté roleplay québécoise de A à Z : le serveur FiveM et ses scripts Lua, le site avec connexion Discord OAuth2 et la documentation Docusaurus. Avant ça, des scripts QBCore et ESX pour RPQC et SecretLife.</p>
+        <div class="mets"><span>Lua</span><span>MySQL</span><span>OAuth2</span><span>Docusaurus</span></div>
+        <div class="cs-links"><a class="btn p sm" href="https://lastway.ca" target="_blank" rel="noopener noreferrer" data-en="Open lastway.ca ↗">Ouvrir lastway.ca ↗</a></div>
+      </div>
+      <div class="shot"><div class="shot-in"><div class="bar"><i></i><i></i><i></i><span>lastway.ca</span></div><img src="../assets/shots/lastway.png" alt="Capture de lastway.ca" data-en-alt="Screenshot of lastway.ca" width="960" height="600" loading="lazy"></div></div>
+    </article>
+
+    <div class="grid" style="margin-top:clamp(28px,4vw,56px)">
+      <article class="card rv">
+        <img src="../assets/shots/pisg.png" alt="Capture de pisg.github.io" data-en-alt="Screenshot of pisg.github.io" width="960" height="600" loading="lazy">
+        <div class="bd"><h3>pisg <small data-en="Docs site">Site de docs</small></h3>
+          <p data-en="The new site for pisg 1.0a, the IRC stats generator: full manual with 108 options, twelve themes, a live theme creator. Zero external requests.">Le nouveau site de pisg 1.0a, le générateur de stats IRC : manuel complet et ses 108 options, douze thèmes, créateur de thèmes en direct. Aucune requête externe.</p>
+          <ul class="tg"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+          <div class="lk"><a href="https://pisg.github.io/" target="_blank" rel="noopener noreferrer" data-en="Site ↗">Site ↗</a><a href="https://github.com/PISG/pisg" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+      </article>
+      <article class="card rv">
+        <img src="../assets/shots/duckhunt.png" alt="Capture de la boutique duckhunt" data-en-alt="Screenshot of the duckhunt shop" width="960" height="600" loading="lazy">
+        <div class="bd"><h3>duckhunt <small data-en="Web shop">Boutique web</small></h3>
+          <p data-en="The web shop for the duckhunt game on IRC Undernet #Canada, paired with duckhunt.mrc.">La boutique web du jeu duckhunt sur IRC Undernet #Canada, avec duckhunt.mrc.</p>
+          <ul class="tg"><li>HTML</li><li>Vercel</li><li>mIRC</li></ul>
+          <div class="lk"><a href="https://duckhunt-steel.vercel.app" target="_blank" rel="noopener noreferrer" data-en="Site ↗">Site ↗</a><a href="https://github.com/DooubleTap/duckhunt.mrc" target="_blank" rel="noopener noreferrer">duckhunt.mrc ↗</a></div></div>
+      </article>
+      <article class="card rv">
+        <div class="ph">3DQueb</div>
+        <div class="bd"><h3>3DQueb <small data-en="Client · private">Client · privé</small></h3>
+          <p data-en="A wholesale ordering portal for Quebec convenience stores. The store enters its access code, sees stock and wholesale prices, and the order reaches the supplier as a clean receipt. Law 25, invisible Turnstile, no tracking.">Un portail de commandes en gros pour les dépanneurs du Québec. Le commerçant entre son code, voit l’inventaire et les prix de gros, et la commande arrive au fournisseur en reçu soigné. Loi 25, Turnstile invisible, aucun traçage.</p>
+          <ul class="tg"><li>Node.js</li><li>Turnstile</li><li data-en="Law 25">Loi 25</li></ul></div>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- ============ ARCHIVES ============ -->
-<section id="archives">
+<!-- ============ SERVICES ============ -->
+<section id="services">
   <div class="wrap">
     <div class="sh rv">
-      <p class="lab" data-en="02 · Archive">02 · Archives</p>
-      <h2 data-en="Still running. Not where my energy goes.">Toujours en marche. Plus là que je mets mon énergie.</h2>
-      <p data-en="Thirteen years of FiveM, eggdrop and mIRC. I keep them alive, they trained me.">Treize ans de FiveM, d’eggdrop et de mIRC. Je les garde en vie, ils m’ont formé.</p>
+      <p class="k">Services</p>
+      <h2 data-en="What I can build <span class='ser'>for you</span>">Ce que je peux bâtir <span class="ser">pour vous</span></h2>
     </div>
-    <ul class="ledger rv">
-      <li>
-        <h3>#Canada<small data-en="Community site · bilingual">Site communautaire · bilingue</small></h3>
-        <p data-en="The bilingual home of #Canada on Undernet: how to connect, web clients, the OhCanada bot documentation, and privacy, terms and cookie pages that follow Quebec’s Law 25.">Le site bilingue de #Canada sur Undernet : comment se connecter, clients web, documentation du robot OhCanada et des pages confidentialité, conditions et témoins conformes à la Loi 25.</p>
-        <span class="lk"><a href="https://undernet.xyz/" target="_blank" rel="noopener noreferrer">undernet.xyz</a><a href="https://github.com/DooubleTap/undernet-canada" target="_blank" rel="noopener noreferrer" data-en="Source">Source</a></span>
-      </li>
-      <li>
-        <h3>Gatekeeper<small data-en="Discord bot · multilingual">Bot Discord · multilingue</small></h3>
-        <p data-en="A Discord.js v14 bot that runs whitelisting and player applications inside Discord, so strict roleplay servers can screen new players without a paid third-party form site.">Un bot Discord.js v14 qui gère la liste blanche et les candidatures directement dans Discord, pour que les serveurs roleplay stricts filtrent les nouveaux joueurs sans site de formulaires tiers payant.</p>
-        <span class="lk"><a href="https://github.com/DooubleTap/Gatekeeper" target="_blank" rel="noopener noreferrer">GitHub</a></span>
-      </li>
-      <li>
-        <h3>lmao.tcl<small>eggdrop · UnderNet · v6.9.0</small></h3>
-        <p data-en="Channel management for eggdrop, maintained since 2017: public commands, ActiveVoice for regulars, per-channel modules, self-registration and one audit trail for ops. Replies as notices, so it never floods a channel.">Gestion de canal pour eggdrop, entretenue depuis 2017 : commandes publiques, ActiveVoice pour les habitués, modules par canal, auto-enregistrement et un seul journal d’audit pour les ops. Répond en notices, donc zéro flood.</p>
-        <span class="lk"><a href="https://lmao-tcl.github.io/" target="_blank" rel="noopener noreferrer" data-en="Site">Site</a><a href="https://github.com/DooubleTap/lmao.tcl" target="_blank" rel="noopener noreferrer">GitHub</a></span>
-      </li>
-      <li>
-        <h3>mIRC<small data-en="16 stars · my most starred repo">16 étoiles · mon dépôt le plus étoilé</small></h3>
-        <p data-en="My collection of mIRC scripts, snippets and aliases, plus duckhunt.mrc and Anti-Spam. Ten years of IRC habits in one place.">Ma collection de scripts, extraits et alias mIRC, plus duckhunt.mrc et Anti-Spam. Dix ans d’habitudes IRC au même endroit.</p>
-        <span class="lk"><a href="https://github.com/DooubleTap/mIRC" target="_blank" rel="noopener noreferrer">mIRC</a><a href="https://github.com/DooubleTap/duckhunt.mrc" target="_blank" rel="noopener noreferrer">duckhunt.mrc</a></span>
-      </li>
-      <li>
-        <h3>docs.rpqc.ca<small data-en="Docs · ESX → QBus">Docs · ESX → QBus</small></h3>
-        <p data-en="Docusaurus documentation for the RPQC community, and a guide to move a server from ESX to QBus.">Documentation Docusaurus pour la communauté RPQC, et un guide pour faire passer un serveur d’ESX à QBus.</p>
-        <span class="lk"><a href="https://docs.rpqc.ca" target="_blank" rel="noopener noreferrer">docs.rpqc.ca</a><a href="https://github.com/DooubleTap/ESX-to-QBus" target="_blank" rel="noopener noreferrer">ESX-to-QBus</a></span>
-      </li>
-    </ul>
+    <div class="caps">
+      <div class="cap rv"><div class="ic">⚙️</div><h3 data-en="Software for your business">Logiciels pour votre entreprise</h3><p data-en="An internal tool or a SaaS idea, end to end like jobsite.im: accounts, Stripe, admin console, bilingual, Law 25.">Un outil interne ou une idée de SaaS, de bout en bout comme jobsite.im : comptes, Stripe, console d’admin, bilingue, Loi 25.</p></div>
+      <div class="cap rv"><div class="ic">🌐</div><h3 data-en="Websites &amp; infrastructure">Sites &amp; infrastructure</h3><p data-en="Front end, back end, hosting, domains, DNS and databases, set up cleanly and documented.">Frontend, backend, hébergement, domaines, DNS et bases de données, installés proprement et documentés.</p></div>
+      <div class="cap rv"><div class="ic">🤖</div><h3 data-en="Bots &amp; integrations">Bots &amp; intégrations</h3><p data-en="Modular Discord bots with a web panel like Kron: tickets, forms, roles, Twitch alerts, your own APIs.">Bots Discord modulaires avec panel web comme Kron : billets, formulaires, rôles, alertes Twitch, vos propres API.</p></div>
+      <div class="cap rv"><div class="ic">🛠️</div><h3 data-en="Legacy rescue">Sauvetage de vieux code</h3><p data-en="Lua resources, eggdrop Tcl, old mIRC scripts: audited and cleaned up without breaking a live server.">Ressources Lua, Tcl d’eggdrop, vieux scripts mIRC : audités et nettoyés sans casser un serveur en marche.</p></div>
+    </div>
   </div>
 </section>
 
-<!-- ============ STACK ============ -->
-<section id="stack">
-  <div class="wrap">
-    <div class="sh rv">
-      <p class="lab" data-en="03 · Tools">03 · Outils</p>
-      <h2 data-en="What I reach for">Ce que j’utilise</h2>
-      <p data-en="The little numbers are from my GitHub: how many of my own repos use that language. Click one to see them.">Les petits chiffres viennent de mon GitHub : combien de mes dépôts utilisent ce langage. Cliquez pour les voir.</p>
+<!-- ============ METHOD ============ -->
+<div class="wrap">
+  <div class="method rv">
+    <p class="k" style="color:var(--o2);font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase" data-en="How I work">Ma façon de travailler</p>
+    <h2 style="margin-top:12px" data-en="Claude Code writes. I decide, and I <span class='ser'>read every diff.</span>">Claude Code écrit. Moi, je décide, et je <span class="ser">lis chaque diff.</span></h2>
+    <p class="in" data-en="I work with Claude Code every day: it reads the repo, proposes and writes; I set direction and standards and review before anything ships. This site was made that way.">Je travaille avec Claude Code tous les jours : il lit le dépôt, propose et écrit ; je fixe la direction et les standards, et je révise avant que quoi que ce soit parte en ligne. Ce site a été fait comme ça.</p>
+    <div class="steps">
+      <div><b>01</b><span data-en="Plan: read the code, ask the right questions.">Planifier : lire le code, poser les bonnes questions.</span></div>
+      <div><b>02</b><span data-en="Build: small, reviewable changes.">Bâtir : de petits changements faciles à réviser.</span></div>
+      <div><b>03</b><span data-en="Verify: run it, look at it, test it.">Vérifier : l’exécuter, le regarder, le tester.</span></div>
+      <div><b>04</b><span data-en="Ship: I read the diff, then it goes live.">Livrer : je lis le diff, ensuite ça part en ligne.</span></div>
     </div>
-    <dl class="stack rv">
-      <div><dt data-en="Software &amp; web">Logiciels &amp; web</dt><dd><span>Node.js 22</span><span>SQLite</span><span>Stripe</span><span><a data-lang="JavaScript" href="https://github.com/DooubleTap?tab=repositories&amp;language=javascript" target="_blank" rel="noopener noreferrer">JavaScript</a></span><span><a data-lang="HTML" href="https://github.com/DooubleTap?tab=repositories&amp;language=html" target="_blank" rel="noopener noreferrer">HTML</a></span><span><a data-lang="CSS" href="https://github.com/DooubleTap?tab=repositories&amp;language=css" target="_blank" rel="noopener noreferrer">CSS</a></span><span>TypeScript</span><span>React</span><span>Fastify</span><span>MariaDB</span></dd></div>
-      <div><dt data-en="Servers">Serveurs</dt><dd><span>Ubuntu</span><span>systemd</span><span>PM2</span><span>Cloudflare</span><span><a data-lang="Shell" href="https://github.com/DooubleTap?tab=repositories&amp;language=shell" target="_blank" rel="noopener noreferrer">Bash</a></span><span>GitHub Pages</span><span>Vercel</span><span>Windows Server</span></dd></div>
-      <div><dt data-en="Bots">Bots</dt><dd><span>discord.js</span><span>OAuth2</span><span>Twitch</span><span>webhooks</span><span>Postmark</span><span>Docusaurus</span></dd></div>
-      <div><dt data-en="Games &amp; IRC">Jeux &amp; IRC</dt><dd><span><a data-lang="Lua" href="https://github.com/DooubleTap?tab=repositories&amp;language=lua" target="_blank" rel="noopener noreferrer">Lua</a></span><span>FiveM</span><span>QBCore</span><span>ESX</span><span>oxmysql</span><span><a data-lang="Tcl" href="https://github.com/DooubleTap?tab=repositories&amp;language=tcl" target="_blank" rel="noopener noreferrer">Tcl</a></span><span><a data-lang="Perl" href="https://github.com/DooubleTap?tab=repositories&amp;language=perl" target="_blank" rel="noopener noreferrer">Perl</a></span><span><a data-lang="mIRC Script" href="https://github.com/DooubleTap?tab=repositories&amp;language=mirc-script" target="_blank" rel="noopener noreferrer">mIRC</a></span></dd></div>
-      <div><dt data-en="AI &amp; workflow">IA &amp; méthode</dt><dd><span>Claude Code</span><span>ChatGPT</span><span>VS Code</span><span>Git</span><span>Trello</span></dd></div>
-    </dl>
   </div>
-</section>
+</div>
 
 <!-- ============ GITHUB ============ -->
 <section id="github">
   <div class="wrap">
     <div class="sh rv">
-      <p class="lab">04 · GitHub</p>
-      <h2 data-en="Thirteen years of commits, forks and fixes">Treize ans de commits, de forks et de correctifs</h2>
+      <p class="k">GitHub</p>
+      <h2 data-en="Thirteen years of <span class='ser'>commits</span>">Treize ans de <span class="ser">commits</span></h2>
       <p data-en="My own projects, and the forks I’ve studied, fixed or run on real servers. From my public GitHub profile.">Mes propres projets, et les forks que j’ai étudiés, corrigés ou fait tourner sur de vrais serveurs. Tiré de mon profil GitHub public.</p>
     </div>
     <dl class="nums rv">
@@ -221,20 +189,20 @@
       <div><dt data-en="Since">Depuis</dt><dd data-gh="since">2013</dd></div>
     </dl>
     <div class="charts" id="charts">
-      <div>
+      <div class="panel rv">
         <h3 data-en="Languages, my own repos">Langages, mes projets</h3>
         <p data-en="repos using it">dépôts qui l’utilisent</p>
         <ul class="bars" id="lang-bars" role="img" aria-label="Langages"></ul>
       </div>
-      <div>
+      <div class="panel rv">
         <h3 data-en="New repositories per year">Nouveaux dépôts par année</h3>
-        <p><span class="legend" style="margin:0"><span><i style="background:var(--acc)"></i><span data-en="own">perso</span></span><span><i style="background:var(--ink)"></i>forks</span></span></p>
+        <div class="legend"><span><i style="background:var(--o)"></i><span data-en="own">perso</span></span><span><i style="background:var(--line2)"></i>forks</span></div>
         <div class="years" id="years" role="img" aria-label="Dépôts par année"></div>
         <div class="ylab" id="year-labels" aria-hidden="true"></div>
       </div>
     </div>
-    <div class="explorer">
-      <h3><span data-en="Every repository">Tous les dépôts</span><small id="repo-count" aria-live="polite"></small></h3>
+    <div class="panel rv">
+      <div class="ex-h"><h3 data-en="Every repository">Tous les dépôts</h3><small id="repo-count" aria-live="polite"></small></div>
       <div class="ex-c">
         <label class="sr" for="repo-q" data-en="Search repositories">Chercher un dépôt</label>
         <input id="repo-q" type="search" placeholder="Chercher : discord, qb, eggdrop…" data-en-ph="Search: discord, qb, eggdrop…" autocomplete="off">
@@ -249,49 +217,48 @@
       <ul class="repo-list" id="repo-list"></ul>
       <div class="ex-f">
         <span><span data-en="Snapshot of">Instantané du</span> <span data-gh-date>24 octobre 2026</span>. <span data-en="Your browser never contacts GitHub from this page.">Votre navigateur ne contacte jamais GitHub depuis cette page.</span></span>
-        <button type="button" class="btn" id="repo-more" hidden data-en="Show more">Afficher plus</button>
+        <button type="button" class="btn sm" id="repo-more" hidden data-en="Show more">Afficher plus</button>
       </div>
-      <noscript><p class="mute">La liste des dépôts a besoin de JavaScript. Tout est aussi sur <a href="https://github.com/DooubleTap?tab=repositories">github.com/DooubleTap</a>.</p></noscript>
+      <noscript><p>La liste des dépôts a besoin de JavaScript. Tout est aussi sur <a href="https://github.com/DooubleTap?tab=repositories">github.com/DooubleTap</a>.</p></noscript>
     </div>
-  </div>
-</section>
 
-<!-- ============ METHOD + SERVICES ============ -->
-<section id="method">
-  <div class="wrap two">
-    <div class="rv">
-      <p class="lab" data-en="05 · Method">05 · Méthode</p>
-      <p class="note" style="margin-top:18px" data-en="Claude Code writes. I decide, and I <em>read every diff</em> before it ships.">Claude Code écrit. Moi, je décide, et je <em>lis chaque diff</em> avant que ça parte en ligne.</p>
-      <div class="steps"><span data-en="Plan">Planifier</span><span data-en="Build">Bâtir</span><span data-en="Verify">Vérifier</span><span data-en="Ship">Livrer</span></div>
-      <p class="mute" style="margin-top:20px;max-width:46ch" data-en="This site was made that way, like pisg.github.io and undernet.xyz. Bilingual, accessible, no tracking, no third-party request.">Ce site a été fait comme ça, tout comme pisg.github.io et undernet.xyz. Bilingue, accessible, sans pistage ni requête vers des tiers.</p>
+    <div class="sh" style="margin-top:clamp(48px,6vw,88px)">
+      <p class="k" data-en="Archive">Archives</p>
+      <h2 data-en="Still running, <span class='ser'>where I started</span>">Toujours en marche, <span class="ser">là où j’ai commencé</span></h2>
     </div>
-    <div class="rv">
-      <p class="lab" data-en="06 · Services">06 · Services</p>
-      <ol class="num-list" style="margin-top:18px">
-        <li><b data-en="Software for your business">Logiciels pour votre entreprise</b><span data-en="An internal tool or a SaaS idea, end to end like jobsite.im: accounts, Stripe, admin console, bilingual, Law 25.">Un outil interne ou une idée de SaaS, de bout en bout comme jobsite.im : comptes, Stripe, console d’admin, bilingue, Loi 25.</span></li>
-        <li><b data-en="Back end &amp; front end">Backend &amp; frontend</b><span data-en="Websites, hosting, domains, DNS and databases, set up cleanly and documented.">Sites web, hébergement, domaines, DNS et bases de données, installés proprement et documentés.</span></li>
-        <li><b data-en="Discord bots &amp; integrations">Bots Discord &amp; intégrations</b><span data-en="Modular bots with a web panel like Kron: tickets, forms, roles, Twitch alerts, your own APIs.">Bots modulaires avec panel web comme Kron : billets, formulaires, rôles, alertes Twitch, vos propres API.</span></li>
-        <li><b data-en="Games, IRC &amp; Twitch">Jeux, IRC &amp; Twitch</b><span data-en="FiveM/RedM servers and Lua scripts, eggdrop and Twitch chat bots, if that’s what you need.">Serveurs FiveM/RedM et scripts Lua, bots eggdrop et de chat Twitch, si c’est ce qu’il vous faut.</span></li>
-        <li><b data-en="Old code, cleaned up">Vieux code, remis à neuf</b><span data-en="Lua resources, eggdrop Tcl, old mIRC scripts: audited and cleaned without breaking a live server.">Ressources Lua, Tcl d’eggdrop, vieux scripts mIRC : audités et nettoyés sans casser un serveur en marche.</span></li>
-      </ol>
+    <div class="leg">
+      <div class="rv"><h3>#Canada<small data-en="Community site">Site communautaire</small></h3><p data-en="Bilingual home of #Canada on Undernet: how to connect, web clients, OhCanada bot docs, Law 25 legal pages.">Le site bilingue de #Canada sur Undernet : connexion, clients web, doc du robot OhCanada, pages légales Loi 25.</p><span class="lk"><a href="https://undernet.xyz/" target="_blank" rel="noopener noreferrer">undernet.xyz ↗</a><a href="https://github.com/DooubleTap/undernet-canada" target="_blank" rel="noopener noreferrer" data-en="Source ↗">Source ↗</a></span></div>
+      <div class="rv"><h3>Gatekeeper<small data-en="Discord bot">Bot Discord</small></h3><p data-en="Whitelisting and player applications inside Discord, without a paid third-party form site.">Liste blanche et candidatures directement dans Discord, sans site de formulaires tiers payant.</p><span class="lk"><a href="https://github.com/DooubleTap/Gatekeeper" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></div>
+      <div class="rv"><h3>lmao.tcl<small>eggdrop · v6.9.0</small></h3><p data-en="Channel management for eggdrop, maintained since 2017. Replies as notices, so it never floods.">Gestion de canal pour eggdrop, entretenue depuis 2017. Répond en notices, donc zéro flood.</p><span class="lk"><a href="https://lmao-tcl.github.io/" target="_blank" rel="noopener noreferrer" data-en="Site ↗">Site ↗</a><a href="https://github.com/DooubleTap/lmao.tcl" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></div>
+      <div class="rv"><h3>mIRC<small data-en="16 stars">16 étoiles</small></h3><p data-en="My collection of mIRC scripts, snippets and aliases, plus Anti-Spam. Ten years of IRC habits.">Ma collection de scripts, extraits et alias mIRC, plus Anti-Spam. Dix ans d’habitudes IRC.</p><span class="lk"><a href="https://github.com/DooubleTap/mIRC" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://docs.rpqc.ca" target="_blank" rel="noopener noreferrer">docs.rpqc.ca ↗</a></span></div>
+    </div>
+    <div class="stackrow">
+      <a data-lang="JavaScript" href="https://github.com/DooubleTap?tab=repositories&amp;language=javascript" target="_blank" rel="noopener noreferrer">JavaScript</a>
+      <a data-lang="HTML" href="https://github.com/DooubleTap?tab=repositories&amp;language=html" target="_blank" rel="noopener noreferrer">HTML</a>
+      <a data-lang="CSS" href="https://github.com/DooubleTap?tab=repositories&amp;language=css" target="_blank" rel="noopener noreferrer">CSS</a>
+      <a data-lang="Lua" href="https://github.com/DooubleTap?tab=repositories&amp;language=lua" target="_blank" rel="noopener noreferrer">Lua</a>
+      <a data-lang="Tcl" href="https://github.com/DooubleTap?tab=repositories&amp;language=tcl" target="_blank" rel="noopener noreferrer">Tcl</a>
+      <a data-lang="Perl" href="https://github.com/DooubleTap?tab=repositories&amp;language=perl" target="_blank" rel="noopener noreferrer">Perl</a>
+      <a data-lang="Shell" href="https://github.com/DooubleTap?tab=repositories&amp;language=shell" target="_blank" rel="noopener noreferrer">Bash</a>
+      <a data-lang="mIRC Script" href="https://github.com/DooubleTap?tab=repositories&amp;language=mirc-script" target="_blank" rel="noopener noreferrer">mIRC</a>
+      <span>TypeScript</span><span>React</span><span>Ubuntu</span><span>PM2</span><span>Vercel</span>
     </div>
   </div>
 </section>
 
 <!-- ============ CONTACT ============ -->
-<section id="contact" class="contact">
-  <div class="wrap">
-    <p class="lab" data-en="07 · Contact">07 · Contact</p>
-    <h2 style="margin-top:18px" data-en="Let’s talk.">On s’en parle.</h2>
+<div class="wrap" id="contact">
+  <div class="contact rv">
+    <h2 data-en="Have a project? <span class='ser'>Let’s talk.</span>">Un projet ? <span class="ser">On s’en parle.</span></h2>
+    <p data-en="Discord is the fastest way to reach me, email works too. French or English, your pick. No form on this site: nothing you send passes through it.">Discord est le moyen le plus rapide de me joindre, le courriel aussi. Français ou anglais, au choix. Aucun formulaire sur ce site : rien de ce que vous envoyez ne passe par lui.</p>
     <a class="mail" href="mailto:seblemery@proton.me">seblemery@proton.me</a>
-    <div class="links">
+    <div class="row">
       <a class="btn" href="https://discord.com/users/76182535192715264" target="_blank" rel="noopener noreferrer">Discord · @DooubleTap</a>
       <a class="btn" href="https://discord.gg/bPmQfJA2tp" target="_blank" rel="noopener noreferrer" data-en="Discord server">Serveur Discord</a>
       <a class="btn" href="https://github.com/DooubleTap" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
-    <p class="avail" data-en="● Available for serious projects. French or English, your pick. No form on this site: nothing you send passes through it.">● Disponible pour projets sérieux. Français ou anglais, au choix. Aucun formulaire sur ce site : rien de ce que vous envoyez ne passe par lui.</p>
   </div>
-</section>
+</div>
 </main>
 
 <footer>
@@ -305,7 +272,7 @@
         <a href="https://github.com/DooubleTap/dooubletap.github.io" target="_blank" rel="noopener noreferrer" data-en="Site source">Code source du site</a>
       </nav>
     </div>
-    <p class="fine" data-en="No cookies, no analytics, no third-party requests. Fonts are hosted here. Site code under the MIT licence. Brand names belong to their owners and appear only to name the tools I use. Psst: double-click the big name up top.">Aucun témoin, aucun outil d’analyse, aucune requête vers des tiers. Les polices sont hébergées ici. Code du site sous licence MIT. Les noms de marque appartiennent à leurs propriétaires et servent seulement à nommer mes outils. Psst : double-cliquez sur le gros nom en haut.</p>
+    <p class="fine" data-en="No cookies, no analytics, no third-party requests. Fonts are hosted here. Site code under the MIT licence. Brand names belong to their owners and appear only to name the tools I use.">Aucun témoin, aucun outil d’analyse, aucune requête vers des tiers. Les polices sont hébergées ici. Code du site sous licence MIT. Les noms de marque appartiennent à leurs propriétaires et servent seulement à nommer mes outils.</p>
   </div>
 </footer>
 
@@ -314,6 +281,6 @@
   <div class="act"><button type="button" data-en="Got it">Compris</button><a href="../cookies/" data-en="Details">Détails</a></div>
 </div>
 <script src="../assets/github-data.js?v=0799fa88"></script>
-<script src="../assets/home.js?v=t2"></script>
+<script src="../assets/home.js?v=t4"></script>
 </body>
 </html>

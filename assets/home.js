@@ -43,7 +43,7 @@ $$('[data-set-lang]').forEach(function(b){
 function syncTheme(){
   var dark = root.getAttribute('data-theme') === 'dark';
   var m = $('meta[name=theme-color]');
-  if(m) m.setAttribute('content', dark ? '#13110f' : '#ebe5d6');
+  if(m) m.setAttribute('content', dark ? '#0a0c15' : '#f6f7fb');
 }
 function flip(){
   var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
@@ -53,26 +53,7 @@ function flip(){
 }
 var tb = $('#theme-btn');
 if(tb) tb.addEventListener('click', flip);
-var mark = $('#mark');
-if(mark) mark.addEventListener('dblclick', function(){
-  flip();
-  mark.classList.add('tap');
-  setTimeout(function(){ mark.classList.remove('tap'); }, 400);
-});
 syncTheme();
-
-/* ---------- Gatineau clock (local to the browser, no network) ---------- */
-var clock = $('#clock');
-if(clock && window.Intl){
-  var tick = function(){
-    try{
-      var f = new Intl.DateTimeFormat(lang() === 'en' ? 'en-CA' : 'fr-CA', {hour:'2-digit', minute:'2-digit', timeZone:'America/Toronto', hour12:false});
-      clock.textContent = t('Gatineau · il est ', 'Gatineau · it is ') + f.format(new Date());
-    }catch(e){}
-  };
-  tick(); setInterval(tick, 20000);
-  document.addEventListener('langchange', tick);
-}
 
 /* ---------- privacy notice ---------- */
 var notice = $('#notice');
@@ -87,7 +68,7 @@ if('IntersectionObserver' in window && !reduce){
     es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
   }, {rootMargin:'0px 0px -6% 0px'});
   $$('.rv').forEach(function(el){ io.observe(el); });
-  var links = $$('.top nav a');
+  var links = $$('.nav a.l');
   var spy = new IntersectionObserver(function(es){
     es.forEach(function(e){
       if(e.isIntersecting) links.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); });
@@ -98,19 +79,56 @@ if('IntersectionObserver' in window && !reduce){
   $$('.rv').forEach(function(el){ el.classList.add('in'); });
 }
 
-/* ---------- live-sites index: row hover/focus drives the screenshot ---------- */
-var rows = $$('#rows .row'), shots = $$('#shots [data-k]'), urlEl = $('#url');
-function show(row){
-  rows.forEach(function(r){ r.classList.toggle('on', r === row); });
-  var k = row.getAttribute('data-shot');
-  shots.forEach(function(s){ s.classList.toggle('on', s.getAttribute('data-k') === k); });
-  var a = $('a.hd', row);
-  if(urlEl) urlEl.textContent = a ? a.getAttribute('href').replace(/^https?:\/\//, '').replace(/\/$/, '') : t('privé', 'private');
+/* ---------- hero: interactive jobsite.im board ---------- */
+var brows = $('#b-rows');
+if(brows){
+  var U = [
+    ['Truck 1','Alex A.','7:00',true,1], ['Truck 2','Blake B.','12:00',false,0], ['Truck 4','Drew D.','8:00',false,0],
+    ['Truck 5','Elliot E.','7:00',true,2], ['Van 1','Jordan J.','16:00',true,3], ['Van 2','Sam S.','6:30',true,0]
+  ].map(function(u){ return {u:u[0], n:u[1], t:u[2], c:u[3], s:u[4]}; });
+  var STAT = function(){ return [t('Prévue','Planned'), t('En cours','In progress'), t('Terminée','Done'), 'T/S']; };
+  var bday = $('#b-day'), bprog = $('#b-prog'), bcount = $('#b-count'), paused = 0;
+  var drawBoard = function(){
+    var st = STAT(), done = 0;
+    brows.innerHTML = U.map(function(r, i){
+      if(r.c) done++;
+      return '<li><span class="u">' + r.u + '</span><span class="n">' + r.n + '</span><span class="tm">' + r.t + '</span>' +
+        '<button type="button" class="chip s' + r.s + '" data-i="' + i + '" data-a="s" aria-label="' + t('Changer le statut', 'Change status') + '">' + st[r.s] + '</button>' +
+        '<button type="button" class="chk' + (r.c ? ' on' : '') + '" data-i="' + i + '" data-a="c" aria-pressed="' + r.c + '" aria-label="' + t('Confirmer', 'Confirm') + '">✓</button></li>';
+    }).join('');
+    bprog.style.width = (done / U.length * 100) + '%';
+    bcount.textContent = done + ' ' + t('sur', 'of') + ' ' + U.length + ' ' + t('confirmées', 'confirmed');
+    bday.textContent = t('Mardi', 'Tuesday');
+  };
+  brows.addEventListener('click', function(e){
+    var b = e.target.closest('button'); if(!b) return;
+    var r = U[+b.getAttribute('data-i')];
+    if(b.getAttribute('data-a') === 'c') r.c = !r.c; else r.s = (r.s + 1) % 4;
+    paused = Date.now(); drawBoard();
+  });
+  drawBoard();
+  document.addEventListener('langchange', drawBoard);
+  if(!reduce) setInterval(function(){
+    if(Date.now() - paused < 6000 || document.hidden) return;
+    var open = U.filter(function(r){ return !r.c; });
+    if(open.length){ open[0].c = true; if(open[0].s === 0) open[0].s = 1; }
+    else{ U[1].c = false; U[2].c = false; U[1].s = 0; U[2].s = 0; }
+    drawBoard();
+  }, 2600);
 }
-rows.forEach(function(r){
-  r.addEventListener('mouseenter', function(){ show(r); });
-  r.addEventListener('focusin', function(){ show(r); });
-});
+
+/* ---------- screenshot tilt ---------- */
+if(!reduce && window.matchMedia && matchMedia('(hover:hover)').matches){
+  $$('.shot').forEach(function(w){
+    var inn = $('.shot-in', w);
+    w.addEventListener('pointermove', function(e){
+      var r = w.getBoundingClientRect();
+      inn.style.setProperty('--ry', (((e.clientX - r.left) / r.width - .5) * 8).toFixed(2) + 'deg');
+      inn.style.setProperty('--rx', ((.5 - (e.clientY - r.top) / r.height) * 6).toFixed(2) + 'deg');
+    });
+    w.addEventListener('pointerleave', function(){ inn.style.setProperty('--rx', '0deg'); inn.style.setProperty('--ry', '0deg'); });
+  });
+}
 
 /* ---------- GitHub snapshot ---------- */
 var GH = window.GH_DATA;
